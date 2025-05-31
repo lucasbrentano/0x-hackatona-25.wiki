@@ -39,7 +39,7 @@ Além disso, buscamos incentivar e fortalecer a colaboração entre os membros d
 
 ### Backend
 
-!https://user-images.githubusercontent.com/.../image.png
+https://user-images.githubusercontent.com/.../image.png
 
 ##  Arquitetura
     
