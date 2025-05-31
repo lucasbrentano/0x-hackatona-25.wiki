@@ -90,8 +90,6 @@ A proposta é oferecer uma plataforma que facilite o envio de feedbacks de manei
 
 ##  Foto da Equipe  
 
-## Devs
-
 ![Imagem do WhatsApp de 2025-05-31 à(s) 05 09 00_2568f40e](https://github.com/user-attachments/assets/a893bf4b-c88f-4391-9b3c-667045378f56)
 
 
