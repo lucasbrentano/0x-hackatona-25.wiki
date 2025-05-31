@@ -50,5 +50,5 @@ Em definição
 - Luis Felipe Flores Acosta  
 - Rodrigo Macuglia Gagliardi de Lima
 
-![image](https://github.com/user-attachments/assets/6325a197-134d-42b1-8561-fb81e5315eed)
+![image]!(https://github.com/user-attachments/assets/030fb6a7-026e-4fad-b751-b157c6d19608)
 
