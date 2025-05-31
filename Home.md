@@ -45,18 +45,23 @@ Além disso, buscamos incentivar e fortalecer a colaboração entre os membros d
 ##  Arquitetura
     
 Docker
+
 Docker é usado para criar ambientes isolados onde o sistema pode rodar da mesma forma em qualquer lugar. Isso evita problemas de configuração e facilita tanto o desenvolvimento quanto a implantação. Com ele, conseguimos colocar o banco de dados, o servidor e outros serviços funcionando juntos de forma organizada e segura, podendo atender vários lugares ao mesmo tempo.
 
 React
+
 React é uma biblioteca que usamos para criar a parte visual da plataforma, como formulários, botões e telas interativas. Ele ajuda a deixar a navegação rápida e eficiente, mostrando apenas as partes que mudam, sem recarregar tudo. Também facilita organizar as telas em blocos reutilizáveis, o que agiliza o desenvolvimento.
 
 TypeScript
+
 TypeScript é uma versão do JavaScript que adiciona segurança ao código, evitando erros enquanto programamos. Ele é essencial para garantir que os dados que entram e saem do sistema estejam corretos. Também ajuda na colaboração entre as pessoas da equipe, pois deixa o código mais claro e confiável.
 
 Tailwind CSS
+
 Tailwind é uma ferramenta que agiliza a criação do design das telas, deixando tudo bonito, moderno e adaptado para funcionar bem em computadores e celulares. Isso é importante para que qualquer pessoa consiga usar a plataforma, independentemente do dispositivo.
 
 Node.js
+
 Node.js é a tecnologia que usamos para fazer a aplicação funcionar no servidor, cuidando de tarefas como receber dados, processar informações e enviar respostas aos usuários. Ele permite que o sistema atenda várias pessoas ao mesmo tempo sem travar, garantindo agilidade e eficiência.
 
 ---
