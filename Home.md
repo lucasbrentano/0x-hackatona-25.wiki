@@ -41,6 +41,12 @@ Além disso, buscamos incentivar e fortalecer a colaboração entre os membros d
 
 ![image](https://github.com/user-attachments/assets/b6d3c6e3-ce04-449f-9a42-ccd4fa598b30)
 
+---
+## Frontend
+
+![Captura de tela 2025-05-31 173710](https://github.com/user-attachments/assets/acdd9508-2591-4d66-9ef7-3b2a6447ca28)
+
+---
 
 ##  Arquitetura
     
