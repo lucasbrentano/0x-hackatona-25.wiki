@@ -35,12 +35,11 @@ Além disso, buscamos incentivar e fortalecer a colaboração entre os membros d
 
 ---
 
-##  Estrutura  
+## Estrutura
 
-- **Frontend**: React  
-- **Backend**: Node.js 
-- **Banco de dados**: MongoDB  
-- **Design**: Figma  
+### Backend
+
+![Stack Tecnológico Completo](image.png)
 
 ##  Arquitetura
     
