@@ -8,11 +8,13 @@ O objetivo deste projeto é transformar a coleta de feedback entre equipes em um
 A ideia é oferecer uma ferramenta que facilite o envio de feedbacks de maneira segura e acessível, promovendo a melhoria contínua dentro das equipes.
 
 ## Stack Utilizada
-- **Front-end:** React Native  
-- **Design:** Figma  
-- **Back-end:** Node.js  
-- **Banco de Dados:** MongoDB  
-- **Integrações:** APIs  
+
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![APIs](https://img.shields.io/badge/API-00599C?style=for-the-badge)
+
 
 ## Protótipo
 - [Figma](#) <!-- www.figma.com/design/rlGYtwCi8Rf2B3E6IQsR86/Untitled?node-id=1-37&t=uCgZWsO9P46q1Ygv-0 -->
