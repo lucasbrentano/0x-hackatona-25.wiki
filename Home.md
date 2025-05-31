@@ -4,8 +4,7 @@
 **0x**
 
 ## Descrição do Projeto
-O objetivo deste projeto é transformar a coleta de feedback entre equipes em uma experiência mais atrativa, anônima, rápida e espontânea.  
-A ideia é oferecer uma ferramenta que facilite o envio de feedbacks de maneira segura e acessível, promovendo a melhoria contínua dentro das equipes.
+O objetivo deste projeto é transformar a coleta de feedback entre equipes em uma experiência mais atrativa, anônima (opcional), rápida, espontânea e divertida. A proposta é oferecer uma ferramenta que facilite o envio de feedbacks de maneira segura e acessível, promovendo a melhoria contínua dentro das equipes.
 
 ## Stack Utilizada
 
