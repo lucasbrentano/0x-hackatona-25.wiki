@@ -17,7 +17,8 @@ A ideia é oferecer uma ferramenta que facilite o envio de feedbacks de maneira 
 
 
 ## Protótipo
-- [Figma](#) <!-- www.figma.com/design/rlGYtwCi8Rf2B3E6IQsR86/Untitled?node-id=1-37&t=uCgZWsO9P46q1Ygv-0 -->
+
+[![Acessar Protótipo no Figma](https://img.shields.io/badge/Ver%20Protótipo-Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/rlGYtwCi8Rf2B3E6IQsR86/Untitled?node-id=1-37&t=JFf66ExrUsb4Ltza-1)
 
 ## Estrutura
 Em definição
