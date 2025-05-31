@@ -1,13 +1,13 @@
 #  Wiki
 
 ##  Nome da Equipe  
-**0X**
+**0x**
 
 ---
 
 ##  Descrição do Projeto  
-O objetivo deste projeto é transformar a coleta de feedback entre equipes em uma experiência mais **atrativa**, **rápida**, **espontânea** e **divertida**.  
-A proposta é oferecer uma plataforma que facilite o envio de feedbacks de maneira **segura** e **acessível**, promovendo uma cultura de **melhoria contínua** e fortalecendo a **colaboração** entre os membros da equipe.  
+O objetivo deste projeto é transformar a coleta de feedback entre equipes em uma experiência mais atrativa, rápida, espontânea e divertida.  
+A proposta é oferecer uma plataforma que facilite o envio de feedbacks de maneira segura e acessível, promovendo uma cultura de melhoria contínua e fortalecendo a colaboração entre os membros da equipe.  
 
 ---
 
