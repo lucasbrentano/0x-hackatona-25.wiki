@@ -52,7 +52,7 @@ Em definição
 
 ## Foto da Equipe
 
-![Equipe 0X](./images/equipe-0x.jpg)
+![Imagem do WhatsApp de 2025-05-31 à(s) 05 09 00_2568f40e](https://github.com/user-attachments/assets/a893bf4b-c88f-4391-9b3c-667045378f56)
 
 
 
