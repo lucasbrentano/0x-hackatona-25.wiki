@@ -1,7 +1,7 @@
 # Wiki
 
 ## Nome da equipe
-**0X**
+**0x**
 
 ## Descrição do Projeto
 O objetivo deste projeto é transformar a coleta de feedback entre equipes em uma experiência mais atrativa, anônima, rápida e espontânea.  
