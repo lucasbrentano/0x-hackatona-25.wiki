@@ -39,7 +39,7 @@ Além disso, buscamos incentivar e fortalecer a colaboração entre os membros d
 
 ### Backend
 
-![Stack Tecnológico Completo](./image.png)
+[![Stack Tecnológico Completo](./image.png)](https://media.discordapp.net/attachments/1378276962421702716/1378431304974204929/backend.png?ex=683c93b1&is=683b4231&hm=35eeebc453b43fbabe64066c0d47528393656f0b53e0b2bf7ba8d3b2259fa3d7&=&format=webp&quality=lossless&width=486&height=648)
 
 ##  Arquitetura
     
