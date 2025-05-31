@@ -8,6 +8,7 @@
 ##  Descrição do Projeto  
 O objetivo deste projeto é transformar a troca de feedback entre as equipes de empresas em algo mais atrativo, rápido, espontâneo e divertido. Queremos oferecer uma plataforma fácil e segura para enviar feedbacks, que pode ser de forma anônima ou não. A ideia é deixar esse processo mais leve, sem burocracia ou aquela sensação chata de obrigação, promovendo uma cultura de melhoria contínua.  
 Além disso, buscamos incentivar e fortalecer a colaboração entre os membros das equipes, criando um ambiente mais saudável e motivador.
+
 ---
 
 ##  Stack Utilizada  
