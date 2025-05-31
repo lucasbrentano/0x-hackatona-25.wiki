@@ -33,6 +33,24 @@ Em definição
 - Visualização de dados ou insights sobre os feedbacks recebidos.  
 - Usuário tem conquista de acordo com sua interação.
 
+---
+
+## User Stories
+
+- **US1:** Eu como usuário gostaria de enviar um feedback  
+- **US2:** Eu como usuário gostaria de enviar um feedback anônimo  
+- **US3:** Eu como usuário gostaria de editar ou excluir um feedback  
+- **US4:** Eu como usuário gostaria de "logar" no sistema  
+- **US5:** Eu como usuário gostaria de acessar o meu XP  
+- **US6:** Eu como usuário gostaria de alterar o meu avatar  
+- **US7:** Eu como usuário gostaria de ver tópicos em alta  
+- **US8:** Eu como ADM gostaria de ter acesso a reports  
+- **US9:** Eu como usuário gostaria de dar like  
+- **US10:** Eu como usuário gostaria de participar de discussões no fórum  
+- **US11:** Eu como usuário anônimo gostaria de dar um feedback privado  
+- **US12:** Eu como usuário gostaria de ter acesso às minhas "conquistas"  
+- **US13:** Eu como usuário gostaria de poder usar reações nos feedbacks 
+
 ## Documentação
 
 - [Repositório Front-end](https://github.com/lucasbrentano/0x-hackatona-25/tree/main/frontend)
