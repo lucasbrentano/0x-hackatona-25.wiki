@@ -23,11 +23,21 @@ O objetivo deste projeto é transformar a coleta de feedback entre equipes em um
 Em definição
 
 ## Funcionalidades
-Em definição
+
+- Usuário tem conquistas de acordo com sua interação.  
+- Permitir que membros enviem feedbacks de forma simples.  
+- Usuário pode escolher enviar feedbacks de forma identificada ou anônima.  
+- Usuário pode enviar feedback a qualquer momento, sem necessidade de formalização.  
+- Possibilidade de visualizar feedbacks recebidos (caso não sejam anônimos).  
+- Alerta para equipes sobre novos feedbacks recebidos.  
+- Visualização de dados ou insights sobre os feedbacks recebidos.  
+- Usuário tem conquista de acordo com sua interação.
 
 ## Documentação
 
 - [Repositório Front-end](https://github.com/lucasbrentano/0x-hackatona-25/tree/main/frontend)
+- [Repositório Back-end](https://github.com/lucasbrentano/0x-hackatona-25/tree/main/backend)  
+
 
 
 ---
