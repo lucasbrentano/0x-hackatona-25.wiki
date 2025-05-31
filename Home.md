@@ -45,13 +45,14 @@ A proposta é oferecer uma plataforma que facilite o envio de feedbacks de manei
 
 ##  Funcionalidades  
 
-1. Usuário conquista recompensas conforme sua interação.  
-2. Permitir que membros enviem feedbacks de forma simples.  
-3. Usuário pode escolher enviar feedbacks identificados ou anônimos.  
-4. Usuário pode enviar feedback a qualquer momento, sem necessidade de formalização.  
-5. Possibilidade de visualizar feedbacks recebidos (caso não sejam anônimos).  
-6. Alerta para equipes sobre novos feedbacks recebidos.  
-7. Visualização de dados e insights sobre os feedbacks recebidos.  
+- Usuário tem conquistas de acordo com sua interação.  
+- Permitir que membros enviem feedbacks de forma simples.  
+- Usuário pode escolher enviar feedbacks de forma identificada ou anônima.  
+- Usuário pode enviar feedback a qualquer momento, sem necessidade de formalização.  
+- Possibilidade de visualizar feedbacks recebidos (caso não sejam anônimos).  
+- Alerta para equipes sobre novos feedbacks recebidos.  
+- Visualização de dados ou insights sobre os feedbacks recebidos.  
+- Usuário tem conquista de acordo com sua interação.  
 
 ---
 
