@@ -66,6 +66,12 @@ Node.js é a tecnologia que usamos para fazer a aplicação funcionar no servido
 
 ---
 
+## Banco de dados
+
+![image](https://github.com/user-attachments/assets/c21b63c2-b2ac-4e9c-b052-38a80166182e)
+
+---
+
 ##  Funcionalidades  
 
 - Usuário tem conquistas de acordo com sua interação.  
