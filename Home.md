@@ -36,7 +36,10 @@ A proposta é oferecer uma plataforma que facilite o envio de feedbacks de manei
 - **Backend**: Node.js + Express  
 - **Banco de dados**: MongoDB  
 - **Design**: Figma  
-- **Deploy**: Em definição  
+
+##  Arquitetura
+    
+   Em definição
 
 ---
 
