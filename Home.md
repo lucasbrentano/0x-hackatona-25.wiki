@@ -15,7 +15,7 @@ A ideia é oferecer uma ferramenta que facilite o envio de feedbacks de maneira 
 - **Integrações:** APIs  
 
 ## Protótipo
-- [Figma](#) <!-- (https://www.figma.com/design/rlGYtwCi8Rf2B3E6IQsR86/Untitled?node-id=1-37&t=uCgZWsO9P46q1Ygv-0) -->
+- [Figma](#) <!-- https://www.figma.com/design/rlGYtwCi8Rf2B3E6IQsR86/Untitled?node-id=1-37&t=uCgZWsO9P46q1Ygv-0 -->
 
 ## Estrutura
 Em definição
