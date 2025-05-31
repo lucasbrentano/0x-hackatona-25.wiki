@@ -33,7 +33,7 @@ A proposta é oferecer uma plataforma que facilite o envio de feedbacks de manei
 ##  Estrutura  
 
 - **Frontend**: React  
-- **Backend**: Node.js + Express  
+- **Backend**: Node.js 
 - **Banco de dados**: MongoDB  
 - **Design**: Figma  
 
