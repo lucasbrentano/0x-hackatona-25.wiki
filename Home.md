@@ -24,8 +24,7 @@ A proposta é oferecer uma plataforma que facilite o envio de feedbacks de manei
 ##  Protótipo  
 
 [![Acessar Protótipo no Figma](https://img.shields.io/badge/Ver%20Protótipo-Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/rlGYtwCi8Rf2B3E6IQsR86/Untitled?node-id=1-37&t=JFf66ExrUsb4Ltza-1)  
-
-> **Confira o protótipo e veja como será a experiência do usuário!**  
+ 
 
 ---
 
