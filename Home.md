@@ -127,4 +127,20 @@ Node.js é a tecnologia que usamos para fazer a aplicação funcionar no servido
 
 ![Imagem do WhatsApp de 2025-05-31 à(s) 05 09 00_2568f40e](https://github.com/user-attachments/assets/a893bf4b-c88f-4391-9b3c-667045378f56)
 
+---
+
+## Contribuição de cada integrante no projeto:
+
+Carlos: Responsável por desenhar as telas no Figma e também trabalhou no desenvolvimento do frontend, cuidando da parte visual do sistema.
+
+Jayme: Contribuiu na construção do frontend, ajudando a implementar as páginas e componentes da aplicação.
+
+João: Criou a documentação na wiki para organizar as informações do projeto e também ficou responsável por manter o GitHub organizado.
+
+Lucas: Criou o banco de dados e definiu a arquitetura do sistema, além de desenvolver o backend e integrar com o frontend. Também colaborou no desenvolvimento da interface.
+
+Luis:  Responsável pela criação das telas no Figma e também ficou encarregado de implementar o frontend.
+
+Rodrigo: Ajudou no backend, especialmente na parte de implementar o recurso de compartilhamento de conquistas, porém acabou não sendo implementado por falta de tempo. Também ficou responsável por escrever as User Stories do projeto.
+
 
