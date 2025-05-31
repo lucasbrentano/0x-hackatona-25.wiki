@@ -39,7 +39,7 @@ Além disso, buscamos incentivar e fortalecer a colaboração entre os membros d
 
 ### Backend
 
-![Stack Tecnológico Completo](https://exemplo.com/image.png)
+![image](https://github.com/user-attachments/assets/b6d3c6e3-ce04-449f-9a42-ccd4fa598b30)
 
 
 ##  Arquitetura
