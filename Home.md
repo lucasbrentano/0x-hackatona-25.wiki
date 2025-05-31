@@ -50,6 +50,9 @@ Em definição
 - Luis Felipe Flores Acosta  
 - Rodrigo Macuglia Gagliardi de Lima
 
-!./images/equipe0x.png
+## Foto da Equipe
+
+![Equipe 0X](./images/equipe-0x.jpg)
+
 
 
